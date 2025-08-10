@@ -1,0 +1,16 @@
+{
+  "name": "aeropanel",
+  "version": "1.0.0",
+  "description": "AeroPanel - Node.js game server panel with wings",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.6",
+    "express": "^4.18.2",
+    "ws": "^8.13.0"
+  }
+}
